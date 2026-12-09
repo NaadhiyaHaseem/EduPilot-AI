@@ -1,0 +1,1065 @@
+
+/* ==================================
+   ZERO//ONE - EduPilot AI
+   Main Website Design
+================================== */
+
+/* 1. Basic Settings */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #080d19;
+    color: #f4f7ff;
+    line-height: 1.6;
+}
+
+/* 2. Header */
+
+header {
+    padding: 25px 8%;
+    border-bottom: 1px solid #1d2a40;
+    background: #0b1220;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.logo span {
+    color: #00c8ff;
+}
+
+.team-name {
+    font-size: 11px;
+    color: #8291ad;
+    letter-spacing: 2px;
+    margin-top: 3px;
+}
+
+/* 3. Main Container */
+
+.container {
+    width: 84%;
+    max-width: 1150px;
+    margin: auto;
+}
+
+/* 4. Welcome Section */
+
+.welcome {
+    padding: 75px 0 65px;
+    text-align: center;
+}
+
+.label {
+    color: #00c8ff;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.welcome h1 {
+    font-size: clamp(30px, 5vw, 48px);
+    line-height: 1.2;
+    margin-bottom: 18px;
+}
+
+.welcome h1 span {
+    color: #00c8ff;
+}
+
+.description {
+    color: #9ba9c2;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+/* 5. Buttons */
+
+button {
+    background: #00c8ff;
+    color: #06101d;
+    border: none;
+    padding: 13px 25px;
+    border-radius: 7px;
+    font-weight: bold;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+button:hover {
+    background: #71e2ff;
+    transform: translateY(-2px);
+}
+
+button:focus-visible {
+    outline: 2px solid white;
+    outline-offset: 3px;
+}
+
+/* 6. Dashboard */
+
+.dashboard {
+    background: #0e1728;
+    border: 1px solid #23334d;
+    border-radius: 15px;
+    padding: 30px;
+    margin-bottom: 60px;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-bottom: 25px;
+}
+
+.section-heading h2,
+.task-section h2 {
+    font-size: 21px;
+}
+
+.status {
+    color: #a6b5cc;
+    font-size: 12px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.status-dot {
+    width: 8px;
+    height: 8px;
+    background: #35e6a0;
+    border-radius: 50%;
+}
+
+/* 7. Statistics Cards */
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+    margin-bottom: 35px;
+}
+
+.stat-card {
+    background: #131f33;
+    border: 1px solid #263954;
+    padding: 22px;
+    border-radius: 10px;
+}
+
+.stat-card p {
+    color: #9ba9c2;
+    font-size: 13px;
+}
+
+.stat-card h3 {
+    font-size: 30px;
+    color: #00c8ff;
+    margin-top: 8px;
+}
+
+/* 8. Task Section */
+
+.task-section {
+    border-top: 1px solid #23334d;
+    padding-top: 25px;
+}
+
+.task-section h2 {
+    margin-bottom: 5px;
+}
+
+.empty-message {
+    color: #8291ad;
+    font-size: 13px;
+    background: #0a1322;
+    border: 1px dashed #30415c;
+    border-radius: 8px;
+    padding: 25px;
+    text-align: center;
+}
+
+/* 9. Footer */
+
+footer {
+    text-align: center;
+    padding: 25px 0;
+    color: #71819d;
+    font-size: 11px;
+    border-top: 1px solid #1d2a40;
+    margin-bottom: 25px;
+}
+
+/* 10. Mobile Layout */
+
+@media (max-width: 600px) {
+    header {
+        padding: 20px 6%;
+    }
+
+    .container {
+        width: 90%;
+    }
+
+    .welcome {
+        padding: 55px 0 45px;
+    }
+
+    .dashboard {
+        padding: 20px;
+    }
+
+    .stats {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .stat-card {
+        padding: 16px;
+    }
+}
+
+/* ==================================
+   11. Study Task Form
+================================== */
+
+.task-form {
+    background: #0a1322;
+    border: 1px solid #263954;
+    border-radius: 12px;
+    padding: 25px;
+    margin: 25px 0;
+}
+
+.task-form label {
+    display: block;
+    color: #dce7f8;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.task-form input {
+    display: block;
+    width: 100%;
+    background: #131f33;
+    color: #f4f7ff;
+    border: 1px solid #30415c;
+    border-radius: 7px;
+    padding: 13px;
+    font-size: 14px;
+    margin-bottom: 20px;
+    outline: none;
+}
+
+.task-form input:focus {
+    border-color: #00c8ff;
+    box-shadow: 0 0 0 3px rgba(0, 200, 255, 0.12);
+}
+
+.task-form input::placeholder {
+    color: #71819d;
+}
+
+.task-form input[type="date"] {
+    color-scheme: dark;
+}
+
+.task-form button {
+    width: 100%;
+    margin-top: 5px;
+}
+/* ==================================
+   12. Smart Study Planner
+================================== */
+
+.planner-section {
+    background: #0a1322;
+    border: 1px solid #263954;
+    border-radius: 12px;
+    padding: 25px;
+    margin-top: 30px;
+}
+
+.planner-section h2 {
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.planner-section label {
+    display: block;
+    color: #dce7f8;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.planner-section input {
+    display: block;
+    width: 100%;
+    background: #131f33;
+    color: #f4f7ff;
+    border: 1px solid #30415c;
+    border-radius: 7px;
+    padding: 13px;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.planner-section input:focus {
+    outline: none;
+    border-color: #00c8ff;
+}
+
+.planner-section button {
+    width: 100%;
+}
+
+#studyPlanResult {
+    margin-top: 25px;
+}
+/* Adaptive Study Planner Dropdown */
+#missedTask {
+display: block;
+width: 100%;
+padding: 15px 18px;
+margin: 12px 0 20px;
+background: #131f33;
+color: #ffffff;
+border: 1px solid #263954;
+border-radius: 10px;
+font-size: 15px;
+font-family: inherit;
+cursor: pointer;
+outline: none;
+transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+#missedTask:hover {
+border-color: #00c8ff;
+}
+
+#missedTask:focus {
+border-color: #00c8ff;
+box-shadow: 0 0 0 3px rgba(0, 200, 255, 0.15);
+}
+
+#missedTask option {
+background: #131f33;
+color: #ffffff;
+padding: 12px;
+}
+
+#rescheduleButton {
+width: 100%;
+margin-top: 5px;
+}
+/* Adaptive Study Planner Result Card */
+#adaptivePlanResult {
+margin-top: 20px;
+line-height: 1.7;
+}
+
+#adaptivePlanResult h3 {
+font-size: 20px;
+margin-bottom: 12px;
+letter-spacing: 0.3px;
+}
+
+#adaptivePlanResult p {
+font-size: 14px;
+color: #d5deed;
+line-height: 1.8;
+}
+
+#adaptivePlanResult strong {
+color: #00c8ff;
+}
+
+#adaptivePlanResult > div {
+background: linear-gradient(135deg, #131f33, #192943) !important;
+padding: 24px !important;
+border-radius: 14px !important;
+border: 1px solid #00c8ff !important;
+box-shadow: 0 8px 25px rgba(0, 200, 255, 0.08);
+}
+/* Study Progress Bar */
+.progress-section {
+margin: 25px 0;
+padding: 24px;
+background: #131f33;
+border: 1px solid #263954;
+border-radius: 14px;
+}
+
+.progress-header {
+display: flex;
+justify-content: space-between;
+align-items: center;
+margin-bottom: 16px;
+}
+
+.progress-header h3 {
+margin: 0;
+color: #ffffff;
+font-size: 18px;
+}
+
+#progressPercentage {
+color: #00c8ff;
+font-size: 20px;
+font-weight: bold;
+}
+
+.progress-track {
+width: 100%;
+height: 10px;
+background: #263954;
+border-radius: 20px;
+overflow: hidden;
+}
+
+.progress-fill {
+width: 0%;
+height: 100%;
+background: linear-gradient(90deg, #00c8ff, #007bff);
+border-radius: 20px;
+transition: width 0.5s ease;
+}
+
+#progressMessage {
+margin: 14px 0 0;
+color: #9ba9c2;
+font-size: 13px;
+}
+/* EduPilot AI Study Assistant */
+.assistant-section {
+margin: 30px 0;
+padding: 25px;
+background: #0d1728;
+border: 1px solid #263954;
+border-radius: 16px;
+}
+
+.assistant-section h2 {
+margin: 10px 0;
+color: #ffffff;
+font-size: 24px;
+}
+
+.chat-messages {
+display: flex;
+flex-direction: column;
+gap: 12px;
+margin: 25px 0;
+max-height: 350px;
+overflow-y: auto;
+}
+
+.chat-message {
+max-width: 85%;
+padding: 14px 17px;
+border-radius: 12px;
+font-size: 14px;
+line-height: 1.7;
+white-space: pre-wrap;
+overflow-wrap: anywhere;
+}
+
+.assistant-message {
+align-self: flex-start;
+background: #192943;
+color: #d5deed;
+border: 1px solid #263954;
+}
+
+.user-message {
+align-self: flex-end;
+background: #073b50;
+color: #ffffff;
+border: 1px solid #00c8ff;
+}
+
+.chat-input-area {
+display: flex;
+gap: 10px;
+}
+
+#chatInput {
+flex: 1;
+min-width: 0;
+padding: 14px;
+border: 1px solid #263954;
+border-radius: 10px;
+background: #131f33;
+color: #ffffff;
+font-size: 14px;
+outline: none;
+}
+
+#chatInput:focus {
+border-color: #00c8ff;
+}
+
+#sendChatButton {
+padding: 12px 22px;
+border: none;
+border-radius: 10px;
+background: #00c8ff;
+color: #08111f;
+font-weight: bold;
+cursor: pointer;
+transition: background 0.3s ease;
+}
+
+#sendChatButton:hover {
+background: #35e6ff;
+}
+
+@media (max-width: 500px) {
+.assistant-section {
+padding: 16px;
+}
+
+
+.chat-input-area {
+    flex-direction: column;
+}
+
+#sendChatButton {
+    width: 100%;
+}
+
+
+}
+/* OUSL Semester & Module Planner */
+.module-planner {
+    margin: 30px 0;
+    padding: 25px;
+    background: #0d1728;
+    border: 1px solid #263954;
+    border-radius: 16px;
+}
+
+.module-planner h2 {
+    margin: 10px 0;
+    color: #ffffff;
+    font-size: 24px;
+}
+
+.module-planner .description {
+    color: #9ba9c2;
+    line-height: 1.7;
+}
+
+.module-controls {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin: 25px 0;
+}
+
+.module-controls label {
+    color: #d5deed;
+    font-size: 14px;
+}
+
+.module-controls select,
+.module-controls input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 13px;
+    background: #131f33;
+    color: #ffffff;
+    border: 1px solid #263954;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+.module-controls select:focus,
+.module-controls input:focus {
+    outline: none;
+    border-color: #00c8ff;
+}
+
+.module-summary {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 15px;
+    margin: 25px 0;
+}
+
+.module-stat {
+    padding: 18px 12px;
+    text-align: center;
+    background: #131f33;
+    border: 1px solid #263954;
+    border-radius: 12px;
+}
+
+.module-stat span {
+    display: block;
+    color: #9ba9c2;
+    font-size: 12px;
+    margin-bottom: 10px;
+}
+
+.module-stat strong {
+    color: #00c8ff;
+    font-size: 24px;
+}
+
+.module-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 15px;
+}
+
+.module-card {
+    padding: 18px;
+    background: #131f33;
+    border: 1px solid #263954;
+    border-radius: 12px;
+}
+
+.module-card h3 {
+    margin: 8px 0;
+    color: #ffffff;
+    font-size: 16px;
+}
+
+.module-card p {
+    color: #9ba9c2;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.module-card select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    background: #0d1728;
+    color: #ffffff;
+    border: 1px solid #263954;
+    border-radius: 8px;
+}
+
+.module-card .module-code {
+    color: #00c8ff;
+    font-weight: bold;
+}
+
+@media (max-width: 500px) {
+    .module-planner {
+        padding: 16px;
+    }
+
+    .module-summary {
+        grid-template-columns: 1fr;
+    }
+}
+/* EduPilot AI Assessment Planner */
+.assessment-section {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+    margin: 30px 0;
+    padding: 20px;
+    background: #0d1728;
+    border: 1px solid #263954;
+    border-radius: 16px;
+    overflow-wrap: anywhere;
+}
+
+.assessment-section h2 {
+    margin: 10px 0;
+    color: #ffffff;
+    font-size: 24px;
+}
+
+.assessment-section .description {
+    color: #9ba9c2;
+    line-height: 1.7;
+}
+
+.assessment-form {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin: 25px 0;
+    width: 100%;
+    min-width: 0;
+}
+
+.assessment-form input,
+.assessment-form select {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 13px;
+    background: #131f33;
+    color: #ffffff;
+    border: 1px solid #263954;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+.assessment-form label {
+    color: #d5deed;
+    font-size: 14px;
+    margin-bottom: -8px;
+}
+
+.assessment-form input:focus,
+.assessment-form select:focus {
+    outline: none;
+    border-color: #00c8ff;
+}
+
+.assessment-form button {
+    padding: 14px;
+    background: #00c8ff;
+    color: #08111f;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.assessment-form button:hover {
+    background: #35e6ff;
+}
+
+.assessment-summary {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 15px;
+    margin: 25px 0;
+}
+
+.assessment-stat {
+    padding: 18px 10px;
+    text-align: center;
+    background: #131f33;
+    border: 1px solid #263954;
+    border-radius: 12px;
+}
+
+.assessment-stat span {
+    display: block;
+    color: #9ba9c2;
+    font-size: 12px;
+    margin-bottom: 10px;
+}
+
+.assessment-stat strong {
+    color: #00c8ff;
+    font-size: 24px;
+}
+
+.assessment-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 15px;
+}
+
+.assessment-card {
+    padding: 18px;
+    background: #131f33;
+    border: 1px solid #263954;
+    border-radius: 12px;
+}
+
+.assessment-card h3 {
+    margin: 8px 0;
+    color: #ffffff;
+    font-size: 16px;
+    overflow-wrap: anywhere;
+}
+
+.assessment-card p {
+    color: #9ba9c2;
+    font-size: 13px;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+.assessment-card button {
+    padding: 9px 12px;
+    margin: 8px 8px 0 0;
+    border: 1px solid #263954;
+    border-radius: 7px;
+    background: #192943;
+    color: #ffffff;
+    cursor: pointer;
+}
+
+.assessment-card button:hover {
+    border-color: #00c8ff;
+}
+
+.assessment-card .assessment-status {
+    color: #00c8ff;
+    font-weight: bold;
+}
+
+@media (max-width: 500px) {
+    .assessment-section {
+        padding: 16px;
+    }
+
+    .assessment-summary {
+        grid-template-columns: 1fr;
+    }
+}
+/* EduPilot AI Prerequisite Checker */
+
+.prerequisite-section {
+    background: #131f33;
+    border: 1px solid #26364d;
+    border-radius: 16px;
+    padding: 28px;
+    margin: 30px 0;
+    color: #ffffff;
+}
+
+.prerequisite-section h2 {
+    color: #ffffff;
+    margin: 10px 0 12px;
+}
+
+.prerequisite-section .description {
+    color: #aebdd0;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.prerequisite-section label {
+    display: block;
+    color: #cbd5e1;
+    margin: 18px 0 8px;
+}
+
+.prerequisite-section select {
+    display: block;
+    width: 100%;
+    padding: 13px;
+    background: #0d1728;
+    color: #ffffff;
+    border: 1px solid #334155;
+    border-radius: 8px;
+    margin-bottom: 18px;
+    font-size: 14px;
+}
+
+.prerequisite-section select:focus {
+    outline: 2px solid #00c8ff;
+    outline-offset: 2px;
+}
+
+.prerequisite-section button {
+    background: #00c8ff;
+    color: #0d1728;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.prerequisite-section button:hover {
+    background: #66ddff;
+    transform: translateY(-1px);
+}
+
+.prerequisite-result {
+    display: none;
+    margin-top: 20px;
+    padding: 16px;
+    background: #0d1728;
+    border: 1px solid #334155;
+    border-radius: 10px;
+    color: #e2e8f0;
+    line-height: 1.8;
+    overflow-wrap: anywhere;
+}
+
+.prerequisite-result.show {
+    display: block;
+}
+
+.prerequisite-result.success {
+    border-left: 4px solid #22c55e;
+}
+
+.prerequisite-result.warning {
+    border-left: 4px solid #f59e0b;
+}
+
+.prerequisite-result.info {
+    border-left: 4px solid #00c8ff;
+}
+
+.prerequisite-result strong {
+    color: #ffffff;
+}
+
+.prerequisite-result small {
+    display: block;
+    margin-top: 10px;
+    color: #aebdd0;
+    line-height: 1.6;
+}
+
+@media (max-width: 600px) {
+    .prerequisite-section {
+        padding: 20px;
+    }
+
+    .prerequisite-section button {
+        width: 100%;
+    }
+}
+/* =====================================
+   EduPilot AI - Study Planner Page
+===================================== */
+
+.planner-header {
+    padding: 25px 5%;
+    background: #131f33;
+    border-bottom: 1px solid #263750;
+}
+
+.planner-header h1 {
+    color: #00c8ff;
+    margin-bottom: 5px;
+}
+
+.planner-header p {
+    color: #b8c5d8;
+    margin-top: 5px;
+}
+
+.planner-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 22px;
+}
+
+.planner-nav a {
+    color: #dce6f5;
+    text-decoration: none;
+    padding: 10px 15px;
+    border-radius: 8px;
+    background: #1c2b42;
+    transition: 0.2s;
+}
+
+.planner-nav a:hover,
+.planner-nav a.active {
+    color: #0d1728;
+    background: #00c8ff;
+}
+
+.planner-main {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 35px 20px;
+}
+
+.planner-welcome {
+    margin-bottom: 30px;
+}
+
+.planner-welcome h2 {
+    color: #00c8ff;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.planner-welcome p {
+    color: #b8c5d8;
+    line-height: 1.6;
+}
+
+.planner-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.planner-card {
+    background: #131f33;
+    border: 1px solid #263750;
+    border-radius: 14px;
+    padding: 24px;
+    transition: transform 0.2s, border-color 0.2s;
+}
+
+.planner-card:hover {
+    transform: translateY(-3px);
+    border-color: #00c8ff;
+}
+
+.planner-card h3 {
+    color: #00c8ff;
+    margin-top: 0;
+    margin-bottom: 12px;
+}
+
+.planner-card p {
+    color: #dce6f5;
+    line-height: 1.6;
+}
+
+.planner-card .planner-note {
+    color: #91a4bd;
+    font-size: 14px;
+}
+
+.planner-back {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 12px 18px;
+    border-radius: 8px;
+    background: #00c8ff;
+    color: #0d1728;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.planner-back:hover {
+    opacity: 0.85;
+}
+
+@media (max-width: 650px) {
+    .planner-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .planner-header {
+        padding: 20px;
+    }
+
+    .planner-welcome h2 {
+        font-size: 25px;
+    }
+}

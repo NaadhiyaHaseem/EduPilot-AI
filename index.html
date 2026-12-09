@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>EduPilot AI | ZERO//ONE</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">ZERO<span>//</span>ONE</div>
+        <p class="team-name">INNOVAX 1.0 · OUSL BSc in IT (2027/28) TEAM</p>
+    </header>
+
+    <main class="container">
+
+        <section class="welcome">
+            <p class="label">YOUR AI STUDY COMPANION</p>
+
+            <h1>Welcome to <span>EduPilot AI</span></h1>
+
+            <p class="description">
+                Plan smarter. Stay focused. Achieve your goals.
+            </p>
+
+            <button id="startButton">Start Planning →</button>
+        </section>
+
+        <section class="dashboard" id="dashboard">
+
+            <div class="section-heading">
+                <div>
+                    <p class="label">YOUR WORKSPACE</p>
+                    <h2>Study Dashboard</h2>
+                </div>
+
+                <div class="status">
+                    <span class="status-dot"></span>
+                    Ready to plan
+                </div>
+            </div>
+
+            <div class="stats">
+
+                <div class="stat-card">
+                    <p>Total Tasks</p>
+                    <h3 id="totalTasks">0</h3>
+                </div>
+
+                <div class="stat-card">
+                    <p>Completed</p>
+                    <h3 id="completedTasks">0</h3>
+                </div>
+
+                <div class="stat-card">
+                    <p>Pending</p>
+                    <h3 id="pendingTasks">0</h3>
+                </div>
+
+            </div>
+
+<div class="task-section">
+
+    <div class="progress-section">
+    <div class="progress-header">
+        <h3>Study Progress</h3>
+        <span id="progressPercentage">0%</span>
+    </div>
+
+
+<div class="progress-track">
+    <div id="progressBar" class="progress-fill"></div>
+</div>
+
+<p id="progressMessage">Start completing tasks to track your progress.</p>
+
+
+</div>
+
+
+    <h2>My Study Tasks</h2>
+
+    <p class="description">
+        Add your assignments and study goals below.
+    </p>
+
+    <div id="taskForm" class="task-form" style="display: none;">
+
+        <label for="taskInput">Task Name</label>
+
+        <input
+            type="text"
+            id="taskInput"
+            placeholder="e.g. Complete my IT assignment"
+        >
+
+        <label for="deadlineInput">Deadline (optional)</label>
+
+        <input
+            type="date"
+            id="deadlineInput"
+        >
+        <label for="durationInput">Estimated Study Time (hours)</label>
+
+<input
+    type="number"
+    id="durationInput"
+    min="0.5"
+    max="100"
+    step="0.5"
+    value="1"
+    required
+>
+
+        <button onclick="addTask()">Add Study Task +</button>
+
+    </div>
+
+    <div id="taskList">
+        <p class="empty-message">
+            No tasks yet. Your study journey starts here!
+        </p>
+    </div>
+
+</div>
+
+            </div>
+            <!-- Smart Study Planner -->
+
+<div class="planner-section">
+
+    <p class="label">SMART PLANNING</p>
+
+    <h2>My Study Plan </h2>
+
+    <p class="description">
+        Let EduPilot AI help you organize your study time.
+    </p>
+
+    <label for="studyHours">Available study hours per day</label>
+
+    <input
+        type="number"
+        id="studyHours"
+        min="1"
+        max="12"
+        value="2"
+    >
+
+    <button id="generatePlanButton">
+        Generate Study Plan →
+    </button>
+
+    <div id="studyPlanResult"></div>
+
+</div>
+
+    </section>
+
+    <!-- Module Score Analysis -->
+    <section class="planner-section">
+
+        <p class="label">SMART ANALYSIS</p>
+
+        <h2> Module Score Analysis</h2>
+
+        <p class="description">
+            Enter your practice scores to find which module needs more attention.
+        </p>
+
+        <label for="moduleName">Module Name</label>
+        <input
+            type="text"
+            id="moduleName"
+            placeholder="e.g. Mathematics"
+        >
+
+        <label for="moduleScore">Practice Score (%)</label>
+        <input
+            type="number"
+            id="moduleScore"
+            min="0"
+            max="100"
+            placeholder="Enter score from 0 to 100"
+        >
+
+        <button id="addScoreButton">Add Module Score →</button>
+
+        <div id="moduleScoreList"></div>
+        <div id="weakTopicResult"></div>
+
+        </section>
+
+    <!-- Adaptive Study Planner -->
+    <section class="planner-section">
+
+        <p class="label">ADAPTIVE LEARNING</p>
+
+        <h2> Adaptive Study Planner</h2>
+
+        <p class="description">
+            Missed a study session? Update your progress and get a new recommendation.
+        </p>
+
+        <label for="missedTask">Select an unfinished task</label>
+
+        <select id="missedTask">
+            <option value="">Choose a task</option>
+        </select>
+
+        <button id="rescheduleButton">
+            Reschedule My Study →
+        </button>
+
+        <div id="adaptivePlanResult"></div>
+
+    </section>
+
+    <footer>
+
+
+            <p>Powered by ZERO//ONE · InnovaX 1.0</p>
+            <p>Think beyond the code.</p>
+        </footer>
+
+    </main>
+
+    <script src="script.js" defer></script>
+    <!-- EduPilot AI Study Assistant -->
+
+<section class="assistant-section">
+
+<p class="label">YOUR LEARNING COMPANION</p>
+
+<h2>EduPilot Study Assistant</h2>
+
+<p class="description">
+    Ask questions and get guidance for your studies.
+</p>
+
+<div id="chatMessages" class="chat-messages">
+    <div class="chat-message assistant-message">
+        Hello! I'm your study assistant. Ask me about study planning,
+        exam preparation, or learning IT concepts.
+    </div>
+</div>
+
+<div class="chat-input-area">
+    <input
+        type="text"
+        id="chatInput"
+        placeholder="Ask a study question..."
+    >
+
+    <button id="sendChatButton">Send</button>
+</div>
+
+
+</section>
+
+<!-- OUSL Semester & Module Planner -->
+<section class="module-planner">
+    <p class="label">OUSL BSc (Hons) in IT</p>
+    <h2>Semester & Module Planner</h2>
+    <p class="description">
+        Organize your modules, track your progress, and plan your studies.
+    </p>
+
+    <div class="module-controls">
+        <label for="moduleLevel">Select Degree Level</label>
+        <select id="moduleLevel">
+            <option value="3">Level 3</option>
+            <option value="4">Level 4</option>
+            <option value="5">Level 5</option>
+        </select>
+
+        <input
+            type="text"
+            id="moduleSearch"
+            placeholder="Search by course code or module name..."
+        >
+    </div>
+
+    <div class="module-summary">
+        <div class="module-stat">
+            <span>Total Modules</span>
+            <strong id="totalModules">0</strong>
+        </div>
+
+        <div class="module-stat">
+            <span>Completed</span>
+            <strong id="completedModules">0</strong>
+        </div>
+
+        <div class="module-stat">
+            <span>Credits Earned</span>
+            <strong id="creditsEarned">0</strong>
+        </div>
+    </div>
+
+    <div id="moduleList" class="module-list"></div>
+</section>
+<!-- EduPilot AI Assessment Planner -->
+<section class="assessment-section">
+    <p class="label">STAY PREPARED</p>
+    <h2>Assessment Planner</h2>
+    <p class="description">
+        Track assignments, quizzes, and examinations in one place.
+    </p>
+
+    <form id="assessmentForm" class="assessment-form">
+        <input
+            type="text"
+            id="assessmentTitle"
+            placeholder="Assessment title"
+            required
+        >
+
+        <select id="assessmentType" required>
+            <option value="Assignment">Assignment</option>
+            <option value="Quiz">Quiz</option>
+            <option value="Examination">Examination</option>
+        </select>
+
+        <input
+            type="text"
+            id="assessmentModule"
+            placeholder="Module code (e.g. COU3304)"
+            required
+        >
+
+        <label for="assessmentDeadline">Due date</label>
+        <input
+            type="date"
+            id="assessmentDeadline"
+            required
+        >
+
+        <button type="submit">Add Assessment</button>
+    </form>
+
+    <div class="assessment-summary">
+        <div class="assessment-stat">
+            <span>Total</span>
+            <strong id="totalAssessments">0</strong>
+        </div>
+
+        <div class="assessment-stat">
+            <span>Pending</span>
+            <strong id="pendingAssessments">0</strong>
+        </div>
+
+        <div class="assessment-stat">
+            <span>Completed</span>
+            <strong id="completedAssessments">0</strong>
+        </div>
+    </div>
+
+    <div id="assessmentList" class="assessment-list"></div>
+</section>
+<!-- EduPilot AI Prerequisite Checker -->
+<section class="prerequisite-section">
+    <p class="label">ACADEMIC REQUIREMENTS</p>
+
+    <h2>Prerequisite Checker</h2>
+
+    <p class="description">
+        Check the prerequisite requirements for your OUSL BSc IT modules.
+    </p>
+
+    <label for="prerequisiteModule">Select a module</label>
+
+    <select id="prerequisiteModule">
+        <option value="">Choose a module</option>
+
+        <optgroup label="Level 3">
+            <option value="ADU3330">
+                ADU3330 - Discrete Mathematics I
+            </option>
+            <option value="COU3303">
+                COU3303 - Software Engineering
+            </option>
+            <option value="COU3306">
+                COU3306 - Data Structures and Algorithms
+            </option>
+        </optgroup>
+
+        <optgroup label="Level 4">
+            <option value="COU4303">
+                COU4303 - Artificial Intelligence
+            </option>
+            <option value="COU4305">
+                COU4305 - Computer Networks
+            </option>
+        </optgroup>
+
+        <optgroup label="Level 5">
+            <option value="LEVEL5">
+                Level 5 - No module-specific prerequisites listed
+            </option>
+        </optgroup>
+    </select>
+
+    <button type="button" id="checkPrerequisiteButton">
+        Check Requirements
+    </button>
+
+    <div
+        id="prerequisiteResult"
+        class="prerequisite-result"
+        aria-live="polite"
+    ></div>
+</section>
+</body>
+</html>
