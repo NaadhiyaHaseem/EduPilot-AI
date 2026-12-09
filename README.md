@@ -4,9 +4,7 @@
 
 EduPilot AI is an educational assistant designed to support students through personalized learning, study planning, and academic progress tracking.
 
-Developed by **Team ZERO//ONE – OUSL** for the InnovaX 1.0 Agentic AI Hackathon.
-
----
+Developed independently by **Naadhiya Haseem**, an Information Technology undergraduate at The Open University of Sri Lanka.
 
 ## 🎯 Project Overview
 
@@ -33,10 +31,8 @@ EduPilot AI aims to make learning more organized, personalized, and effective by
 
 ```text
 EduPilot-AI/
-│
 ├── server/
 │   └── server.js
-│
 ├── index.html
 ├── study-planner.html
 ├── style.css
@@ -45,18 +41,20 @@ EduPilot-AI/
 └── package-lock.json
 ```
 
-## 👥 Team
+## 👩‍💻 Developer
 
-**ZERO//ONE – OUSL**
+**Naadhiya Haseem**
 
-Developed by undergraduate students of The Open University of Sri Lanka.
+BSc in Information Technology  
+The Open University of Sri Lanka
 
-## 🎓 Hackathon
+## 🎯 Project Goals
 
-InnovaX 1.0 – Agentic AI Hackathon
-
-Organized by IEEE Computer Society Chapter of SUSL.
+- Explore educational technology.
+- Develop practical software development skills.
+- Explore AI-powered educational solutions.
+- Build useful tools to improve students' learning experiences.
 
 ---
 
-*Making learning smarter, one step at a time.* 🌱
+*Learning, building, and improving one step at a time.* 🌱
